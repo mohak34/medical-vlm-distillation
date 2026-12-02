@@ -5,3 +5,4 @@ checkpoints/
 runs/
 results/*.pt
 docs/
+.DS_Store
