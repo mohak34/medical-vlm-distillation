@@ -1,0 +1,49 @@
+seed,model,group,AUROC diff vs teacher,equivalent within +-0.005,equivalent within +-0.01,equivalent within +-0.02
+0,Supervised,NIH all 14,"0.106 [0.096, 0.117]",no,no,no
+0,Supervised,NIH seen (10),"0.095 [0.081, 0.109]",no,no,no
+0,Supervised,NIH held-out (4),"0.135 [0.120, 0.150]",no,no,no
+0,Supervised,IU-Xray,"-0.072 [-0.094, -0.050]",no,no,no
+0,A: embedding,NIH all 14,"-0.001 [-0.002, 0.001]",yes,yes,yes
+0,A: embedding,NIH seen (10),"-0.001 [-0.003, 0.001]",yes,yes,yes
+0,A: embedding,NIH held-out (4),"-0.000 [-0.004, 0.003]",yes,yes,yes
+0,A: embedding,IU-Xray,"0.003 [-0.004, 0.009]",no,yes,yes
+0,B: score,NIH all 14,"-0.034 [-0.038, -0.029]",no,no,no
+0,B: score,NIH seen (10),"-0.001 [-0.003, 0.002]",yes,yes,yes
+0,B: score,NIH held-out (4),"-0.117 [-0.130, -0.102]",no,no,no
+0,B: score,IU-Xray,"-0.035 [-0.048, -0.023]",no,no,no
+0,A+B,NIH all 14,"-0.001 [-0.003, 0.001]",yes,yes,yes
+0,A+B,NIH seen (10),"0.000 [-0.002, 0.003]",yes,yes,yes
+0,A+B,NIH held-out (4),"-0.005 [-0.008, -0.001]",no,yes,yes
+0,A+B,IU-Xray,"-0.003 [-0.009, 0.004]",no,yes,yes
+1,Supervised,NIH all 14,"0.105 [0.095, 0.117]",no,no,no
+1,Supervised,NIH seen (10),"0.092 [0.078, 0.106]",no,no,no
+1,Supervised,NIH held-out (4),"0.138 [0.123, 0.153]",no,no,no
+1,Supervised,IU-Xray,"-0.062 [-0.086, -0.039]",no,no,no
+1,A: embedding,NIH all 14,"-0.001 [-0.003, 0.001]",yes,yes,yes
+1,A: embedding,NIH seen (10),"-0.001 [-0.003, 0.001]",yes,yes,yes
+1,A: embedding,NIH held-out (4),"0.001 [-0.003, 0.003]",yes,yes,yes
+1,A: embedding,IU-Xray,"-0.001 [-0.008, 0.006]",no,yes,yes
+1,B: score,NIH all 14,"-0.034 [-0.039, -0.030]",no,no,no
+1,B: score,NIH seen (10),"-0.002 [-0.004, 0.000]",yes,yes,yes
+1,B: score,NIH held-out (4),"-0.115 [-0.129, -0.101]",no,no,no
+1,B: score,IU-Xray,"-0.034 [-0.047, -0.022]",no,no,no
+1,A+B,NIH all 14,"-0.002 [-0.004, 0.000]",yes,yes,yes
+1,A+B,NIH seen (10),"-0.001 [-0.003, 0.001]",yes,yes,yes
+1,A+B,NIH held-out (4),"-0.004 [-0.008, 0.001]",no,yes,yes
+1,A+B,IU-Xray,"-0.002 [-0.009, 0.005]",no,yes,yes
+2,Supervised,NIH all 14,"0.110 [0.100, 0.121]",no,no,no
+2,Supervised,NIH seen (10),"0.097 [0.084, 0.110]",no,no,no
+2,Supervised,NIH held-out (4),"0.144 [0.128, 0.158]",no,no,no
+2,Supervised,IU-Xray,"-0.063 [-0.085, -0.042]",no,no,no
+2,A: embedding,NIH all 14,"-0.003 [-0.005, -0.001]",yes,yes,yes
+2,A: embedding,NIH seen (10),"-0.003 [-0.005, -0.001]",yes,yes,yes
+2,A: embedding,NIH held-out (4),"-0.002 [-0.005, 0.001]",yes,yes,yes
+2,A: embedding,IU-Xray,"-0.001 [-0.008, 0.007]",no,yes,yes
+2,B: score,NIH all 14,"-0.039 [-0.043, -0.035]",no,no,no
+2,B: score,NIH seen (10),"-0.001 [-0.003, 0.001]",yes,yes,yes
+2,B: score,NIH held-out (4),"-0.135 [-0.149, -0.121]",no,no,no
+2,B: score,IU-Xray,"-0.036 [-0.049, -0.023]",no,no,no
+2,A+B,NIH all 14,"-0.002 [-0.004, -0.000]",yes,yes,yes
+2,A+B,NIH seen (10),"-0.001 [-0.003, 0.001]",yes,yes,yes
+2,A+B,NIH held-out (4),"-0.003 [-0.007, 0.001]",no,yes,yes
+2,A+B,IU-Xray,"-0.003 [-0.009, 0.004]",no,yes,yes
